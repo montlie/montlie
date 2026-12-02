@@ -9,7 +9,7 @@ hi ⟡ my name is andrew or elias\
 semi-inactive ꫂ but i hop on\
 now and then to see what's up\
 ⠀\
-⁺　  .⠀⠀⠀⠀✦⠀⠀⠀⠀.　 ⁺\
+✦\
 ⠀\
 big fan of bad things, sig games, reading\
 & writing, as well as musical theatre\
