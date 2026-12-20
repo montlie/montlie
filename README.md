@@ -1,13 +1,13 @@
 <div align="center">
 
 
-<img src="https://files.catbox.moe/tqg4jp.png" width=10% height=10%>\
+<img src="https://64.media.tumblr.com/c46493b869c432adc6c72c438d720fda/340048c5c82634ce-d2/s400x600/3c67a820f86dc0645c74091907bbe9eac1143bf3.pnj" width=7% height=7%>\
 ⠀
 ⠀\
 hi ⟡ my name is andrew or elias [he/him]\
 16yo—fictionkin, id of andrew (bad things + aftg)\
 mostly semi-active, but when online i'm probably\
-sat w my bffs [@freakyfied](https://github.com/freakyfied) [@ST4RGAZEY](https://github.com/ST4RGAZEY)
+sat w my bffs [@freakyfied](https://github.com/freakyfied) [@ST4RGAZEY](https://github.com/ST4RGAZEY)\
 ⠀\
 ✦\
 ⠀\
