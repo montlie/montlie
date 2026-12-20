@@ -4,7 +4,7 @@
 <img src="https://files.catbox.moe/tqg4jp.png" width=10% height=10%>\
 ⠀
 ⠀\
-hi ⟡ my name is andrew [he/him]\
+hi ⟡ my name is andrew or elias [he/him]\
 16yo—fictionkin, id of andrew (bad things + aftg)\
 mostly semi-active. i hop on now and then tho\
 ⠀\
