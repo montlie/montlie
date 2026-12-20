@@ -6,13 +6,14 @@
 ⠀\
 hi ⟡ my name is andrew or elias [he/him]\
 16yo—fictionkin, id of andrew (bad things + aftg)\
-mostly semi-active. i hop on now and then tho\
+mostly semi-active, but when online i'm probably\
+sat w my bffs [@freakyfied](https://github.com/freakyfied) [@ST4RGAZEY](https://github.com/ST4RGAZEY)
 ⠀\
 ✦\
 ⠀\
 big fan of bad things, sig games, reading\
 & writing, as well as musical theatre\
-[operation mincemeat fans please int♡]\
+[operation mincemeat fans please int ♡]\
 check out my rentry for more awesome aura facts
 
   
