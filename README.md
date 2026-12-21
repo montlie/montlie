@@ -4,10 +4,10 @@
 
 ⠀
 ⠀\
-hi ⟡ my name is andrew or elias [he/him]\
-16yo—fictionkin, id of andrew (bad things + aftg)\
-mostly semi-active, but when online i'm probably\
-sat w my bffs [@freakyfied](https://github.com/freakyfied) [@ST4RGAZEY](https://github.com/ST4RGAZEY)\
+hi ⟡ call me andrew or elias/mike if we're  close\
+hehim 16yo—fictionkin, id of andrew (bad things + aftg)\
+mostly semi-active, but when online i'm probably sat\
+w my bffs [@freakyfied](https://github.com/freakyfied) [@ST4RGAZEY](https://github.com/ST4RGAZEY)\
 ⠀\
 <img src="https://files.catbox.moe/tqg4jp.png" width=10% height=10%>\
 ⠀\
