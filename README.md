@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<img src="https://64.media.tumblr.com/c46493b869c432adc6c72c438d720fda/340048c5c82634ce-d2/s400x600/3c67a820f86dc0645c74091907bbe9eac1143bf3.pnj" width=7% height=7%>\
+
 ⠀
 ⠀\
 hi ⟡ my name is andrew or elias [he/him]\
@@ -9,7 +9,7 @@ hi ⟡ my name is andrew or elias [he/him]\
 mostly semi-active, but when online i'm probably\
 sat w my bffs [@freakyfied](https://github.com/freakyfied) [@ST4RGAZEY](https://github.com/ST4RGAZEY)\
 ⠀\
-✦\
+<img src="https://64.media.tumblr.com/c46493b869c432adc6c72c438d720fda/340048c5c82634ce-d2/s400x600/3c67a820f86dc0645c74091907bbe9eac1143bf3.pnj" width=5% height=5%>\
 ⠀\
 big fan of bad things, sig games, reading\
 & writing, as well as musical theatre\
