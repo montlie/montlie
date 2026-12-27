@@ -24,5 +24,3 @@ check out my rentry for more awesome aura facts
 
 </details>
 
-
-[color my tree](https://colormytree.me/2026/01JE958N8R21VYZWMDFCMGEXY0)
