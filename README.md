@@ -4,8 +4,8 @@
 
 ⠀
 ⠀\
-hi ⟡ call me andrew or elias/mike if we're  close\
-hehim 16yo—fictionkin, id of andrew (bad things + aftg)\
+hi ⟡ call me andrew or elias\
+hehim 16—fictionkin, id of andrew (bad things + aftg)\
 mostly semi-active, but when online i'm probably sat\
 w my bffs [@freakyfied](https://github.com/freakyfied) [@ST4RGAZEY](https://github.com/ST4RGAZEY)\
 ⠀\
