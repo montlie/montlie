@@ -12,7 +12,7 @@ i need my 20k hours\
 <img src="https://files.catbox.moe/tqg4jp.png" width=10% height=10%>\
 ⠀\
 i love bad things, sig games and\
-aftg the most. also musicals a lot\
+aftg. also musicals a lot\
 [operation mincemeat fans int]
 
   
