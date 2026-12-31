@@ -5,16 +5,15 @@
 ⠀
 ⠀\
 hi ⟡ call me andrew or elias\
-hehim 16—fictionkin, id of andrew (bad things + aftg)\
-mostly semi-active, but when online i'm probably sat\
-w my bffs [@freakyfied](https://github.com/freakyfied) [@ST4RGAZEY](https://github.com/ST4RGAZEY)\
+hehim 16—fictionkin\
+hopefully more active now\
+i need my 20k hours\
 ⠀\
 <img src="https://files.catbox.moe/tqg4jp.png" width=10% height=10%>\
 ⠀\
-big fan of bad things, sig games, reading\
-& writing, as well as musical theatre\
-[operation mincemeat fans please int ♡]\
-check out my rentry for more awesome aura facts
+i love bad things, sig games and\
+aftg the most. also musicals a lot\
+[operation mincemeat fans int]
 
   
 <details>
